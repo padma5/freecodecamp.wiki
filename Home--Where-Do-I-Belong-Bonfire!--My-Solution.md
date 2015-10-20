@@ -1,4 +1,6 @@
 Welcome to the freecodecamp wiki!
+
+
 function where(arr, num) {
   // Find my place in this sorted array.
    arr.sort(function(a, b) {
